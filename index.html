@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Seepje Baby Shampoo</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f7a8bb; /* babyroze */
+    color: #222;
+  }
+
+  /* Memphis vormen */
+  .shape {
+    position: absolute;
+    opacity: 0.15;
+  }
+  .triangle {
+    width: 0;
+    height: 0;
+    border-left: 35px solid transparent;
+    border-right: 35px solid transparent;
+    border-bottom: 60px solid;
+  }
+  .triangle.pink { border-bottom-color: #f7a28b; }
+  .triangle.gray { border-bottom-color: #6a6173; }
+  .triangle.yellow { border-bottom-color: #bbc14a; }
+  .triangle.purple { border-bottom-color: #b491be; }
+
+  .circle {
+    border-radius: 50%;
+    background-color: #e1c4b9;
+    width: 80px;
+    height: 80px;
+  }
+  .circle.white {
+    background-color: #fff;
+  }
+  .circle.pattern {
+    background-image:
+      radial-gradient(#6a6173 2px, transparent 2px),
+      radial-gradient(#6a6173 2px, transparent 2px);
+    background-position: 0 0, 10px 10px;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+  }
+
+  .zigzag {
+    width: 80px;
+    height: 8px;
+    background: repeating-linear-gradient(
+      45deg,
+      #000,
+      #000 4px,
+      transparent 4px,
+      transparent 8px
+    );
+  }
+
+  .plus {
+    font-weight: bold;
+    font-size: 38px;
+    color: #3b3a39;
+    opacity: 0.15;
+  }
+
+  /* Container */
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    position: relative;
+    background-color: #f7a28b33; /* lichte roze transparantie */
+    border-radius: 20px;
+  }
+
+  /* Hero sectie */
+  .hero {
+    text-align: center;
+    padding: 60px 20px 40px;
+    color: #6a6173;
+    position: relative;
+  }
+
+  .hero img.logo {
+    max-width: 150px;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 {
+    font-size: 3em;
+    margin-bottom: 0.3em;
+    text-shadow: 1px 1px 3px #6a6173;
+  }
+
+  .hero p {
+    font-size: 1.3em;
+    margin-bottom: 1em;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+    text-shadow: 1px 1px 2px #6a6173;
+  }
+
+  .btn {
+    background-color: #6a6173;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-weight: bold;
+    font-size: 1.2em;
+    text-decoration: none;
+    box-shadow: 0 6px 8px #5c536acc;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #524a5f;
+  }
+
+  /* Features en reviews grid */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+  @media(max-width:700px) {
+    .grid-2 {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .card {
+    background: #fff7f7;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 2px 5px 15px #f7a28b88;
+    font-weight: 600;
+    font-size: 1.1em;
+    color: #6a6173;
+    text-align: center;
+  }
+
+  /* Product tekst sectie */
+  .product-info {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff7f7;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 2px 5px 15px #f7a28b88;
+    color: #6a6173;
+    font-weight: 600;
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
